@@ -1,0 +1,7 @@
+{
+    "rust-analyzer.linkedProjects": [
+        "code/rust-lab/Cargo.toml"
+    ],
+    "python.defaultInterpreterPath": "${workspaceFolder}/code/python-lab/.venv/bin/python",
+    
+}
